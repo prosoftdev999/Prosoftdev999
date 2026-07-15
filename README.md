@@ -20,43 +20,27 @@ I build scalable backend systems, modern web applications, AI-powered tools, and
 
 ### Languages
 
-* Python
-* TypeScript
-* JavaScript
-* SQL
+* Python, TypeScript, JavaScript, SQL
 
 ### Backend
 
-* FastAPI
-* REST APIs
-* Async Python
-* PostgreSQL
+* FastAPI, REST APIs, Async Python, PostgreSQL
 
 ### Frontend
 
-* React
-* TypeScript
-* HTML5
-* CSS3
+* React, TypeScript, HTML5, CSS3
 
 ### AI & Data
 
-* OpenAI APIs
-* AI Tooling
-* LLM Applications
-
+* OpenAI APIs, AI Tooling, LLM Applications
+  
 ### Blockchain
 
-* Web3 Development
-* Smart Contract Integration
-* Wallet Integration
+* Web3 Development, Smart Contract Integration, Wallet Integration, 
 
 ### DevOps
 
-* Docker
-* Git
-* GitHub
-* Linux
+* Docker, Git, GitHub, Linux
 
 ---
 
